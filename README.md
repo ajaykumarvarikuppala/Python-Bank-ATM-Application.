@@ -1,5 +1,3 @@
-# Python-Bank-ATM-Application.
-
 # Python Bank ATM Application
 
 ## About the Project
